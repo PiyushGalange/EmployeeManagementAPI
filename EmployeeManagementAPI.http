@@ -1,0 +1,121 @@
+
+@EmployeeManagementAPI_HostAddress = http://localhost:5057
+
+### Get Weather Forecast
+GET {{EmployeeManagementAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+### 1. Add New Employee
+POST {{EmployeeManagementAPI_HostAddress}}/api/employee
+Content-Type: application/json
+
+{
+    "empName": "Amit Patil",
+    "email": "amit@gmail.com",
+    "departmentID": 1,
+    "salary": 60000,
+    "joiningDate": "2026-11-28",
+    "isActive": true
+}
+
+### 2. Get All Employees
+GET {{EmployeeManagementAPI_HostAddress}}/api/employee
+Accept: application/json
+
+### 3. Get Employee By ID
+GET {{EmployeeManagementAPI_HostAddress}}/api/employee/1
+Accept: application/json
+
+### 4. Update Employee
+PUT {{EmployeeManagementAPI_HostAddress}}/api/employee/1
+Content-Type: application/json
+
+{
+    "empName": "Amit Patil",
+    "email": "amit@gmail.com",
+    "departmentID": 1,
+    "salary": 65000,
+    "joiningDate": "2026-11-28",
+    "isActive": true
+}
+
+### 5. Delete Employee
+DELETE {{EmployeeManagementAPI_HostAddress}}/api/employee/1
+
+
+### Add New Employee
+POST http://localhost:5057/api/employee
+Content-Type: application/json
+
+{
+    "empName": "Rahul Sharma",
+    "email": "rahul@gmail.com",
+    "departmentID": 1
+}
+
+### Get All Employees
+GET http://localhost:5057/api/employee
+Accept: application/json
+
+### Update Employee
+PUT http://localhost:5057/api/employee/3
+Content-Type: application/json
+
+{
+    "empName": "Rahul Sharma",
+    "email": "rahul@gmail.com",
+    "departmentID": 1,
+    "salary": 65000,
+    "joiningDate": "2026-12-01",
+    "isActive": true
+}
+
+### Get Updated Employee
+GET http://localhost:5057/api/employee
+Accept: application/json
+
+### Delete Employee
+DELETE http://localhost:5057/api/employee/3
+
+### Get All Employees
+GET http://localhost:5057/api/employee
+Accept: application/json
+
+### Add Test Employee
+POST http://localhost:5057/api/employee
+Content-Type: application/json
+
+{
+    "empName": "Test User",
+    "email": "testuser@gmail.com",
+    "departmentID": 1,
+    "salary": 45000,
+    "joiningDate": "2026-12-01",
+    "isActive": true
+}
+
+### Test Duplicate Email in PUT
+PUT http://localhost:5057/api/employee/4
+Content-Type: application/json
+
+{
+    "empName": "Test User",
+    "email": "amit@gmail.com",
+    "departmentID": 1,
+    "salary": 50000,
+    "joiningDate": "2026-12-01",
+    "isActive": true
+}
+
+### Update Employee - Same Email
+PUT http://localhost:5057/api/employee/4
+Content-Type: application/json
+
+{
+    "empName": "Test User",
+    "email": "testuser@gmail.com",
+    "departmentID": 1,
+    "salary": 50000,
+    "joiningDate": "2026-12-01",
+    "isActive": true
+}

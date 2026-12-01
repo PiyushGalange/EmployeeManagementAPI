@@ -1,0 +1,19 @@
+# Build files
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Development settings
+appsettings.Development.json
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+
+appsettings.json
